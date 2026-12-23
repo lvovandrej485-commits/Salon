@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Локон — парикмахерская</title>
+  <style>
+    :root {
+      --rosa: #d96a7b;
+      --temno: #3b2c35;
+      --svet: #fdf6f4;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--svet);
+      color: var(--temno);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--temno);
+      color: #fff;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .logo { font-size: 24px; font-weight: bold; }
+    .logo span { color: var(--rosa); }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+    nav a:hover { color: var(--rosa); }
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #f7d1d8, #f3e6d8);
+    }
+    .hero h1 { font-size: 40px; margin-bottom: 15px; }
+    .hero p { font-size: 20px; margin-bottom: 25px; }
+    .btn {
+      display: inline-block;
+      background: var(--rosa);
+      color: #fff;
+      padding: 14px 35px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 18px;
+    }
+    .btn:hover { background: #b85262; }
+    section { max-width: 1000px; margin: 0 auto; padding: 50px 20px; }
+    h2 { text-align: center; font-size: 30px; margin-bottom: 30px; }
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 25px;
+      width: 280px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    .card h3 { margin-bottom: 10px; }
+    .price { color: var(--rosa); font-size: 20px; font-weight: bold; }
+    .masters { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+    .master {
+      background: #fff;
+      border-radius: 12px;
+      padding: 25px;
+      width: 280px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    .avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: var(--rosa);
+      color: #fff;
+      font-size: 32px;
+      line-height: 80px;
+      margin: 0 auto 15px;
+    }
+    footer {
+      background: var(--temno);
+      color: #fff;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    footer a { color: var(--rosa); text-decoration: none; }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 28px; }
+      nav a { margin-left: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Ло<span>кон</span></div>
+    <nav>
+      <a href="#uslugi">Услуги</a>
+      <a href="#masters">Мастера</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Ваша красота — наша забота</h1>
+    <p>Стрижки, окрашивание и уход в уютной парикмахерской «Локон»</p>
+    <a href="#contacts" class="btn">Записаться</a>
+  </div>
+
+  <section id="uslugi">
+    <h2>Услуги и цены</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Женская стрижка</h3>
+        <p>Стрижка любой сложности + укладка</p>
+        <p class="price">от 1 200 ₽</p>
+      </div>
+      <div class="card">
+        <h3>Мужская стрижка</h3>
+        <p>Классика, фейд, оформление бороды</p>
+        <p class="price">от 700 ₽</p>
+      </div>
+      <div class="card">
+        <h3>Окрашивание</h3>
+        <p>Однотонное, сложные техники, уход</p>
+        <p class="price">от 2 500 ₽</p>
+      </div>
+      <div class="card">
+        <h3>Уход и лечение</h3>
+        <p>Маски, кератин, ботокс для волос</p>
+        <p class="price">от 1 500 ₽</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="masters">
+    <h2>Наши мастера</h2>
+    <div class="masters">
+      <div class="master">
+        <div class="avatar">А</div>
+        <h3>Анна</h3>
+        <p>Топ-стилист, опыт 8 лет</p>
+      </div>
+      <div class="master">
+        <div class="avatar">М</div>
+        <h3>Мария</h3>
+        <p>Колорист, сложное окрашивание</p>
+      </div>
+      <div class="master">
+        <div class="avatar">С</div>
+        <h3>Сергей</h3>
+        <p>Мужские стрижки и бороды</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts">
+    <h2>Как нас найти</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Адрес</h3>
+        <p>ул. Примерная, д. 10</p>
+      </div>
+      <div class="card">
+        <h3>Телефон</h3>
+        <p><a href="tel:+79001234567">+7 (900) 123-45-67</a></p>
+      </div>
+      <div class="card">
+        <h3>Часы работы</h3>
+        <p>Пн–Сб: 9:00–20:00, Вс: выходной</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Парикмахерская «Локон». Ждём вас!</p>
+  </footer>
+
+</body>
+</html>
